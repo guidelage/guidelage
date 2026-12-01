@@ -1,5 +1,5 @@
 ### Hello, I'm Guilherme Lage 👋
-```Front-End Developer | UX/UI Designer```
+```IA Engineer | UX/UI Designer```
 
 ---
 
