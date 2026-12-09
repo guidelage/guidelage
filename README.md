@@ -1,53 +1,52 @@
-### Hello, I'm Guilherme Lage 👋
-```Front-End Development | UX/UI Designer```
+### Hi, I'm Guilherme Lage 👋
+`AI Engineer | Full-Stack Builder | UI/UX Background`
 
 ---
 
 ### 👨‍💻 About Me
 
-I am a creative professional with a solid **10-year background in Graphic and UX/UI Design**, now channeling my passion for technology into Front-End Development.
+I build end-to-end **AI-powered applications, data platforms, and civic/business systems**—combining backend engineering in **Python & PostgreSQL** with a **10-year background in UI/UX & Product Design**.
 
-I specialize in transforming complex concepts and high-fidelity prototypes from **Figma** and **Photoshop** into pixel-perfect, responsive, and interactive web interfaces.
+Instead of stopping at notebooks or prototypes, I focus on shipping complete, usable, and secure software: from LLM orchestration, structured outputs, and automated CI/security pipelines to clean, responsive TypeScript interfaces.
 
 ---
 
-### 🛠️ My Tech Stack
+### 🛠️ Tech Stack (Auto-Updated by Usage)
 
-My skills cover the entire process of creating digital products, from the initial user interface design to the final deployment.
+> *Automatically synced daily from my repositories (languages, frameworks, and infra ranked by actual usage).*
 
-| Front-End Development     | UX/UI Design        | Tooling & DevOps           |
-| ------------------------- | ------------------- | -------------------------- |
-| [![My Skills](https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,redux,tailwind&perline=4)](https://skillicons.dev) | [![My Skills](https://skillicons.dev/icons?i=figma,ps)](https://skillicons.dev) | [![My Skills](https://skillicons.dev/icons?i=git,vite,webpack,jest,vercel,netlify&perline=3)](https://skillicons.dev) |
+<!-- AUTO-STACK:START -->
+[![Core Stack](https://skillicons.dev/icons?i=py,ts,postgres,react,fastapi,supabase,astro,tailwind,cloudflare,vercel,git,githubactions,figma,ps&perline=7)](https://skillicons.dev)
+<!-- AUTO-STACK:END -->
 
-### 🌱 Currently Exploring
+#### 🤖 AI, Data & Engineering Ecosystem
 
-Technologies I'm frequently studying to expand my skill set into full-stack development.
+<!-- AUTO-AI:START -->
+![LLM Workflows](https://img.shields.io/badge/LLM_Workflows-0d1117?style=for-the-badge&logo=anthropic&logoColor=00bfbf)
+![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=00bfbf)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL_%2F_RLS-0d1117?style=for-the-badge&logo=postgresql&logoColor=00bfbf)
+![CI / AppSec](https://img.shields.io/badge/CI_%26_AppSec-0d1117?style=for-the-badge&logo=githubactions&logoColor=00bfbf)
+<!-- AUTO-AI:END -->
 
-[![My Skills](https://skillicons.dev/icons?i=nodejs,nestjs,py,java&perline=5)](https://skillicons.dev)
+---
+
+### 📊 Coding Activity
+
+<div align="center">
+  <img width="48%" src="https://github-readme-stats-seven-wine-69.vercel.app/api/top-langs/?username=guidelage&layout=compact&langs_count=8&hide_border=true&title_color=00bfbf&text_color=c9d1d9&bg_color=0d1117" alt="Guilherme Lage's Top Languages"/>
+</div>
 
 ---
 
 ### 📫 Get in Touch
 
-I'm always open to discussing design, technology, or new collaboration opportunities. Let's connect!
+Open to conversations around **AI Engineering, LLM products, civic tech, and remote opportunities**.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/souguilage/" target="_blank">
-    <img align="center" src="https://skillicons.dev/icons?i=linkedin" alt="Guilherme Lage's LinkedIn"/>
+    <img align="center" src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/>
   </a>
   <a href="mailto:souguilage@gmail.com" target="_blank">
-    <img align="center" src="https://skillicons.dev/icons?i=gmail" alt="Send an Email to Guilherme Lage"/>
-  </a>
-  <a href="https://www.instagram.com/guidelage" target="_blank">
-    <img align="center" src="https://skillicons.dev/icons?i=instagram" alt="Guilherme Lage's Instagram"/>
+    <img align="center" src="https://skillicons.dev/icons?i=gmail" alt="Email"/>
   </a>
 </p>
-  
----
-
-### 📊 My GitHub Stats
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats-seven-wine-69.vercel.app/api?username=guidelage&show_icons=true&count_private=true&hide_border=true&title_color=00bfbf&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117" alt="Guilherme Lage's GitHub Stats"/>
-  <img width="41%" src="https://github-readme-stats-seven-wine-69.vercel.app/api/top-langs/?username=guidelage&layout=compact&hide_border=true&title_color=00bfbf&text_color=00bfbf&bg_color=0d1117" alt="Guilherme Lage's Top Languages"/>
-</div>
