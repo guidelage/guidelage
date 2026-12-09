@@ -1,0 +1,40 @@
+name: Update Tech Stack Automatically
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # Roda todo dia às 03h (BRT)
+  workflow_dispatch:    # Permite rodar manualmente na aba Actions
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Scan repositories and update README
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+          GH_USERNAME: guidelage
+          INCLUDE_ORGS: mandatogvpd
+        run: python scripts/update_stack.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [[ -n $(git status --porcelain README.md) ]]; then
+            git add README.md
+            git commit -m "chore: auto-update tech stack by usage"
+            git push
+          else
+            echo "Nenhuma mudança na stack."
+          fi
