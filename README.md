@@ -16,7 +16,7 @@ Instead of stopping at notebooks or prototypes, I focus on shipping complete, us
 > *Automatically synced daily from my repositories (languages, frameworks, and infra ranked by actual usage).*
 
 <!-- AUTO-STACK:START -->
-[![Core Stack](https://skillicons.dev/icons?i=py,ts,postgres,react,fastapi,supabase,astro,tailwind,cloudflare,vercel,git,githubactions,figma,ps&perline=7)](https://skillicons.dev)
+[![Core Stack](https://skillicons.dev/icons?i=git,figma,ps&perline=7)](https://skillicons.dev)
 <!-- AUTO-STACK:END -->
 
 #### 🤖 AI, Data & Engineering Ecosystem
@@ -24,8 +24,6 @@ Instead of stopping at notebooks or prototypes, I focus on shipping complete, us
 <!-- AUTO-AI:START -->
 ![LLM Workflows](https://img.shields.io/badge/LLM_Workflows-0d1117?style=for-the-badge&logo=anthropic&logoColor=00bfbf)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=00bfbf)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL_%2F_RLS-0d1117?style=for-the-badge&logo=postgresql&logoColor=00bfbf)
-![CI / AppSec](https://img.shields.io/badge/CI_%26_AppSec-0d1117?style=for-the-badge&logo=githubactions&logoColor=00bfbf)
 <!-- AUTO-AI:END -->
 
 ---
