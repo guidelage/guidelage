@@ -5,9 +5,9 @@
 
 ### 👨‍💻 About Me
 
-I build end-to-end **AI-powered applications, data platforms, and civic/business systems**—combining backend engineering in **Python & PostgreSQL** with a **10-year background in UI/UX & Product Design**.
+Software and AI Engineer working with **Python**, **TypeScript**, **PostgreSQL**, and **LLMs**.
 
-Instead of stopping at notebooks or prototypes, I focus on shipping complete, usable, and secure software: from LLM orchestration, structured outputs, and automated CI/security pipelines to clean, responsive TypeScript interfaces.
+I have a 10-year background in UI/UX Design, so I usually take ideas from architecture to a finished interface instead of stopping at scripts or notebooks. Most of my current work involves LLM integrations, data platforms, and automated CI/security pipelines.
 
 ---
 
