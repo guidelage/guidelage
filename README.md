@@ -16,14 +16,14 @@ I have a 10-year background in UI/UX Design, so I usually take ideas from archit
 > *Automatically synced daily from my repositories (languages, frameworks, and infra ranked by actual usage).*
 
 <!-- AUTO-STACK:START -->
-[![Core Stack](https://skillicons.dev/icons?i=git,figma,ps&perline=7)](https://skillicons.dev)
+[![Core Stack](https://skillicons.dev/icons?i=html,githubactions,js,cloudflare,py,ts,css,postgres,bash,react,vite,docker,vercel,git&perline=7)](https://skillicons.dev)
 <!-- AUTO-STACK:END -->
 
 #### 🤖 AI, Data & Engineering Ecosystem
 
 <!-- AUTO-AI:START -->
-![LLM Workflows](https://img.shields.io/badge/LLM_Workflows-0d1117?style=for-the-badge&logo=anthropic&logoColor=00bfbf)
-![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=00bfbf)
+![Semgrep](https://img.shields.io/badge/Semgrep-0d1117?style=for-the-badge&logo=semgrep&logoColor=00bfbf)
+![Trivy](https://img.shields.io/badge/Trivy-0d1117?style=for-the-badge&logo=aquasec&logoColor=00bfbf)
 <!-- AUTO-AI:END -->
 
 ---
