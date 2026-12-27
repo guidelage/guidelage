@@ -16,7 +16,7 @@ I have a 10-year background in UI/UX Design, so I usually take ideas from archit
 > *Automatically synced daily from my repositories (languages, frameworks, and infra ranked by actual usage).*
 
 <!-- AUTO-STACK:START -->
-[![Core Stack](https://skillicons.dev/icons?i=githubactions,py,html,js,cloudflare,ts,css,postgres,bash,react,vite,docker,vercel,git&perline=7)](https://skillicons.dev)
+[![Core Stack](https://skillicons.dev/icons?i=githubactions,js,py,html,ts,cloudflare,css,postgres,bash,react,vite,docker,vercel,tailwind&perline=7)](https://skillicons.dev)
 <!-- AUTO-STACK:END -->
 
 #### 🤖 AI, Data & Engineering Ecosystem
@@ -27,6 +27,7 @@ I have a 10-year background in UI/UX Design, so I usually take ideas from archit
 ![Pydantic](https://img.shields.io/badge/Pydantic-0d1117?style=for-the-badge&logo=pydantic&logoColor=00bfbf)
 ![Semgrep](https://img.shields.io/badge/Semgrep-0d1117?style=for-the-badge&logo=semgrep&logoColor=00bfbf)
 ![Trivy](https://img.shields.io/badge/Trivy-0d1117?style=for-the-badge&logo=aquasec&logoColor=00bfbf)
+![Anthropic_SDK](https://img.shields.io/badge/Anthropic_SDK-0d1117?style=for-the-badge&logo=anthropic&logoColor=00bfbf)
 <!-- AUTO-AI:END -->
 
 ---
