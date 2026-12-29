@@ -16,7 +16,7 @@ I have a 10-year background in UI/UX Design, so I usually take ideas from archit
 > *Automatically synced daily from my repositories (languages, frameworks, and infra ranked by actual usage).*
 
 <!-- AUTO-STACK:START -->
-[![Core Stack](https://skillicons.dev/icons?i=js,githubactions,ts,vercel,py,html,cloudflare,css,react,postgres,bash,tailwind,nextjs,vite&perline=7)](https://skillicons.dev)
+[![Core Stack](https://skillicons.dev/icons?i=js,githubactions,ts,vercel,py,html,css,cloudflare,react,postgres,bash,tailwind,nextjs,vite&perline=7)](https://skillicons.dev)
 <!-- AUTO-STACK:END -->
 
 #### 🤖 AI, Data & Engineering Ecosystem
